@@ -1,0 +1,53 @@
+# Auditory N1/MMN during treadmill walking (passive frequency oddball)
+
+Raw 32-channel EEG recorded while 22 healthy young adults listened passively to an auditory
+frequency-oddball sequence in four within-subject conditions: sitting, treadmill walking, walking
+while carrying a cup of water, and walking while carrying a mass- and fill-height-matched clay-filled
+cup. The study examines how the walking state (vs sitting) and a liquid-carrying task state modulate
+the early auditory N1 and the mismatch negativity (MMN).
+
+## What is here
+
+- **22 subjects × 4 conditions** of raw continuous EEG (BrainVision format), plus tone-onset events.
+- The concurrent postural condition is the BIDS `acq` label:
+  `acq-sit`, `acq-walkfree`, `acq-walkwater`, `acq-walkclay` (task = `oddball` throughout).
+- **Events** (`*_events.tsv`): `standard` = complex tone (500/1000/1500 Hz partials); `deviant` =
+  frequency deviant (+/-10%, upward and downward collapsed). Tone 75 ms (5-ms rise/fall),
+  SOA 500 +/- 10 ms, 80 dB SPL binaural. Sounds were task-irrelevant (participants ignored them).
+- **Acquisition:** BioSemi ActiveTwo, 32 scalp electrodes (10-20), reference CMS/DRL, 1024 Hz. A
+  bipolar EOG and the mastoid/nose-tip electrodes are included as `EOG`/`misc` channels.
+
+## Reproducing the paper's reported statistics
+
+The reported statistics (e.g. the Sit vs Walk-Free N1 interaction, F(1,21) = 6.26) are reproduced
+**deterministically, on any OS, from the subject-averaged ERP arrays** deposited on Zenodo
+(`derived/erp_arrays_n22.mat`), **not** by re-running preprocessing from this raw EEG. The raw→ERP
+preprocessing uses FastICA, whose ocular-component solution is platform-dependent, so re-running it
+on a different machine reproduces the direction and significance of the effect but not the exact F to
+two decimals. This raw dataset is provided for full transparency and for anyone who wishes to re-run
+or vary the preprocessing.
+
+## Links
+
+- Analysis code (raw→ERP→statistics→figures/tables): https://github.com/KurayamaT/walkingMMN2
+- Reproducibility set + derived arrays + kinematics (Zenodo): DOI assigned at publication
+- Article: DOI assigned at publication
+
+## License, ethics, citation
+
+- License: **CC0-1.0** (public-domain dedication; required by OpenNeuro).
+- Ethics: approved by the Chiba University Graduate School of Medicine (#1481); shared as
+  de-identified data within the participant consent terms.
+- Please cite the article and this dataset (DOIs above) if you use these data.
+
+---
+This dataset was organised into BIDS with MNE-BIDS.
+
+Appelhoff, S., Sanderson, M., Brooks, T., Vliet, M., Quentin, R., Holdgraf, C., Chaumon, M., Mikulan,
+E., Tavabi, K., Höchenberger, R., Welke, D., Brunner, C., Rockhill, A., Larson, E., Gramfort, A. and
+Jas, M. (2019). MNE-BIDS: Organizing electrophysiological data into the BIDS format and facilitating
+their analysis. Journal of Open Source Software 4: (1896). https://doi.org/10.21105/joss.01896
+
+Pernet, C. R., Appelhoff, S., Gorgolewski, K. J., Flandin, G., Phillips, C., Delorme, A., Oostenveld,
+R. (2019). EEG-BIDS, an extension to the brain imaging data structure for electroencephalography.
+Scientific Data, 6, 103. https://doi.org/10.1038/s41597-019-0104-8
