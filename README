@@ -19,7 +19,7 @@ control condition.
   `deviant` is a frequency deviant with all partials shifted ±10% (upward: 550/1100/1650 Hz;
   downward: 450/900/1350 Hz). Upward and downward deviants were pooled under a single `deviant`
   label in both the deposited events and the reported ERP analyses. Tone duration was 75 ms,
-  including 5-ms rise and fall times; SOA was 500 ± 10 ms; intensity was 80 dB SPL, binaural.
+  including 5-ms rise and fall times; SOA was 500 ± 10 ms; the nominal presentation level was 80 dB SPL, binaural.
   Participants were instructed to ignore the sounds.
 - Acquisition: BioSemi ActiveTwo with 32 scalp EEG electrodes positioned according to the
   international 10–20 system, sampled at 1024 Hz. BioSemi CMS/DRL common-mode feedback was used
@@ -33,22 +33,30 @@ control condition.
 
 ## Reproducing the paper's reported statistics
 
-For exact numerical reproduction of the statistics reported in the article — including the Sit
-versus Walk-Free N1-window interaction, *F*(1, 21) = 6.26 — use the archived participant-level
-ERP arrays (`derived/erp_arrays_n22.mat`, distributed with the analysis-code repository and the
-Zenodo archive), not the raw EEG. Re-running the raw-to-ERP preprocessing may produce small
-numerical differences, because FastICA component estimation can vary with software versions,
-numerical libraries, and execution environment; exact agreement with the reported test statistics
-to two decimal places is therefore not guaranteed when preprocessing is repeated from the raw EEG.
+For exact numerical reproduction of the principal analyses reported in the article, use
+`derivatives/reproducibility/erp_arrays_n22.mat`, the deposited kinematic outcome tables,
+and `per_subject_trial_counts_n22.csv`. The original ERP dataset underlies the principal
+Sit versus Walk-Free N1-window interaction (+0.280 µV; F(1, 21) = 6.26).
+The separate 1.0-Hz reprocessing reference in Table 3B (+0.326 µV) is used only for the
+filter comparison; the corresponding filter and no-ICA ERP-array variants are available
+from the corresponding author on reasonable request.
+Re-running raw-to-ERP preprocessing can produce different ICA outputs and ERPs.
+
 The raw dataset here is provided for transparency, independent reprocessing, and evaluation of
 alternative preprocessing choices.
 
 ## Links
 
-- Analysis code (raw EEG → ERP → statistics → figures and tables):
-  https://github.com/KurayamaT/walking-eeg-n1-mmn (public repository, released at article publication)
-- Reproducibility set, derived ERP arrays, and raw kinematic data: Zenodo DOI to be added
-- Article: DOI to be added
+- Analysis code for statistical reproduction from derived data:
+  https://github.com/KurayamaT/walking-eeg-n1-mmn
+- Raw wrist/L3 accelerometry: `sourcedata/kinematic/` (117 CSV files).
+- Reproducibility set: `derivatives/reproducibility/` in this dataset.
+- Article: Treadmill walking differentially modulates early auditory responses to standard
+  and deviant sounds. European Journal of Neuroscience. DOI: 10.1111/ejn.70761.
+
+The kinematic long table and wide tables contain the same derived measurements in different
+layouts. The CSV update prepared on 12 November 2026 synchronizes the long table with the
+wide tables used for Table 4B; no manuscript numerical result is changed.
 
 ## License, ethics, and citation
 
