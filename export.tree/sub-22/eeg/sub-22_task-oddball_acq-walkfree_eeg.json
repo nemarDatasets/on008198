@@ -1,0 +1,23 @@
+{
+  "TaskName": "oddball",
+  "Manufacturer": "BioSemi",
+  "PowerLineFrequency": 50,
+  "SamplingFrequency": 1024.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 609.9990234375,
+  "RecordingType": "continuous",
+  "EEGReference": "CMS/DRL (BioSemi active reference and ground)",
+  "EEGGround": "DRL (BioSemi)",
+  "EEGPlacementScheme": "based on the extended 10/20 system",
+  "EEGChannelCount": 32,
+  "EOGChannelCount": 2,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 3,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Passive auditory frequency oddball. Standard = complex tone of three partials (500, 1000, 1500 Hz); deviants = upward (+10%: 550/1100/1650 Hz) and downward (-10%: 450/900/1350 Hz) variants, collapsed as 'deviant'. Tone 75 ms (5-ms rise/fall), SOA 500 +/- 10 ms, 80 dB SPL binaural. Sounds were task-irrelevant (ignored). The acq label gives the concurrent postural condition.",
+  "Instructions": "Ignore the sounds.",
+  "ManufacturersModelName": "ActiveTwo",
+  "CapManufacturer": "BioSemi",
+  "HardwareFilters": "n/a"
+}
