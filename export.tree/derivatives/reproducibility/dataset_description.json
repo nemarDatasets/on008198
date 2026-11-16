@@ -1,0 +1,5 @@
+{
+  "Name": "Reproducibility set (subject-averaged ERP arrays + derived kinematic tables)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative"
+}

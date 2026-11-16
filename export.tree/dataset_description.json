@@ -1,0 +1,25 @@
+{
+    "Name": "Auditory N1/MMN during treadmill walking (passive frequency oddball)",
+    "BIDSVersion": "1.9.0",
+    "DatasetType": "raw",
+    "Authors": [
+        "Taichi Kurayama",
+        "Daisuke Matsuzawa"
+    ],
+    "GeneratedBy": [
+        {
+            "Name": "MNE-BIDS",
+            "Version": "0.19.0",
+            "CodeURL": "https://mne.tools/mne-bids/"
+        }
+    ],
+    "License": "CC0",
+    "InstitutionName": "Chiba University Graduate School of Medicine",
+    "EthicsApprovals": [
+        "Chiba University Graduate School of Medicine #1481"
+    ],
+    "DatasetDOI": "doi:10.18112/openneuro.ds008198.v1.0.2",
+    "ReferencesAndLinks": [
+        "doi:10.1111/ejn.70761"
+    ]
+}
