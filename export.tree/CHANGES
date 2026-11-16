@@ -1,6 +1,0 @@
-1.0.2 2026-11-11
-  - Synchronize the derived kinematic long table with the deposited wide tables used in the article; update reproduction instructions and article DOI. The canonical ERP arrays, raw recordings, wide tables and reported results are unchanged.
-1.0.1 2026-07-27
-  - Corrected derivatives/reproducibility/per_subject_trial_counts_n22.csv to the canonical retained-trial counts used in the manuscript (12 cells; affects only the Table 1B trial-count comparison).
-1.0.0 2026-07-24
-  - version 1.0
