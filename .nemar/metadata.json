@@ -2,12 +2,39 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Auditory N1/MMN during treadmill walking (passive frequency oddball)",
+  "description": "Raw EEG recordings from 22 healthy young adults performing a passive auditory frequency-oddball task in four within-participant conditions: sitting, treadmill walking, walking while carrying a cup of water, and walking while carrying a matched clay-filled cup. The dataset supports examination of how walking modulates the early auditory N1 and mismatch negativity (MMN), and whether carrying liquid adds further modulation relative to a matched control. Raw EEG, tone-onset events, accelerometry source data, and a reproducibility derivative set are provided.",
+  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system (32 scalp electrodes, 10-20 system, 1024 Hz) plus bipolar EOG, two mastoid and one nose-tip auxiliary channels. Standard complex tones (500/1000/1500 Hz partials) and frequency deviants (±10%) were presented binaurally at a nominal 80 dB SPL, with 75 ms duration and SOA of 500 ± 10 ms. Participants were instructed to ignore the sounds. Wrist and L3 accelerometry was also collected.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
     "Taichi Kurayama": {},
     "Daisuke Matsuzawa": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "mismatch negativity"
+    },
+    {
+      "term": "N1"
+    },
+    {
+      "term": "auditory oddball"
+    },
+    {
+      "term": "treadmill walking"
+    },
+    {
+      "term": "dual-task"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds008198.v1.0.2",
@@ -41,12 +68,12 @@
     }
   ],
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
-    "36 B (1 files)"
+    "7.78 GB (387 files)"
   ],
   "formats": [
     ".csv",
@@ -56,36 +83,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
-  ],
-  "description": "Raw EEG recordings from 22 healthy young adults performing a passive auditory frequency-oddball task in four within-participant conditions: sitting, treadmill walking, walking while carrying a cup of water, and walking while carrying a matched clay-filled cup. The dataset supports examination of how walking modulates the early auditory N1 and mismatch negativity (MMN), and whether carrying liquid adds further modulation. Raw data, tone-onset events, accelerometry and a reproducibility set are provided for independent reprocessing.",
-  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system (32 scalp electrodes, 10-20 system, 1024 Hz), plus bipolar EOG, mastoid and nose-tip auxiliary channels. Stimuli were complex tones (500/1000/1500 Hz partials; 75 ms; SOA 500 ± 10 ms; 80 dB SPL) with ±10% frequency deviants, presented binaurally while participants ignored the sounds.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "mismatch negativity"
-    },
-    {
-      "term": "N1"
-    },
-    {
-      "term": "auditory oddball"
-    },
-    {
-      "term": "treadmill walking"
-    },
-    {
-      "term": "Walking",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D016138"
-    },
-    {
-      "term": "Evoked Potentials, Auditory",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005072"
-    }
+    ".vmrk",
+    ".yml"
   ],
   "source_hash": "849505eddd30ac2ad88dbdb9920ddbaafcdf0002bae0a5694ac7df0de4dbeec7"
 }
