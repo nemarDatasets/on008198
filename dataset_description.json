@@ -18,7 +18,7 @@
   "EthicsApprovals": [
     "Chiba University Graduate School of Medicine #1481"
   ],
-  "DatasetDOI": "doi:10.18112/openneuro.ds008198.v1.0.2",
+  "DatasetDOI": "10.82901/nemar.on008198",
   "ReferencesAndLinks": [
     "doi:10.1111/ejn.70761"
   ],
@@ -28,5 +28,6 @@
       "URL": "https://openneuro.org/datasets/ds008198/versions/1.0.2",
       "Version": "1.0.2"
     }
-  ]
+  ],
+  "Version": "1.0.0"
 }
