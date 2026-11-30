@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.on008198-blue)](https://doi.org/10.82901/nemar.on008198)
+
 # Auditory N1/MMN during treadmill walking (passive frequency oddball)
 
 This dataset contains raw EEG recordings from 22 healthy young adults performing a passive
